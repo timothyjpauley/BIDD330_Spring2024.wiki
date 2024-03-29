@@ -1,0 +1,3 @@
+This is a placeholder for my documentation for Power BI, Jupyter notebook, and Tableau
+
+![](https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.codewander.com%2Fwp-content%2Fuploads%2F2018%2F05%2FpowerBI.png&tbnid=fcmbjO-Sms6SGM&vet=12ahUKEwjYqMmny5qFAxUBJkQIHazzBmEQMygregUIARC4AQ..i&imgrefurl=http%3A%2F%2Fwww.codewander.com%2Fpower-bi-with-opencart-product-performance%2F&docid=iFu6tACtlCinaM&w=770&h=578&q=Power%20BI%20Logo%20PNG&ved=2ahUKEwjYqMmny5qFAxUBJkQIHazzBmEQMygregUIARC4AQ)
