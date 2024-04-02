@@ -230,6 +230,8 @@ Homework output
 
  
 
+![image](https://github.com/timothyjpauley/BIDD330_Spring2024/assets/23246939/d42e1e0a-99da-4607-ab4d-05e5a02e08cd)
+
  
 Below are some hints for you:
 DAX Code
