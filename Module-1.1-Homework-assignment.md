@@ -70,6 +70,8 @@ Step 5: Bring all the data together in the Power BI Application. The model shoul
 Homework output
 
  
+![image](https://github.com/timothyjpauley/BIDD330_Spring2024/assets/23246939/f461d63b-6fbc-4351-a73e-e1317e28fe87)
+
 
  
 
