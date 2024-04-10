@@ -9,7 +9,8 @@ Here is a helpful video I found to create such documentation in GitHub
 ![image](https://github.com/timothyjpauley/BIDD330_Spring2024/assets/23246939/9cf8a45c-7c73-478d-a6d8-719ea704c356)
 
 
+This screenshot was helpful too
 
-
+![image](https://github.com/timothyjpauley/BIDD330_Spring2024/assets/23246939/3fbec6c6-a309-48af-8d8a-7b248ae46953)
 
 -Tim
