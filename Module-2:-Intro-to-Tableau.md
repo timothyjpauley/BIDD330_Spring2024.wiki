@@ -5,6 +5,7 @@ we would upload it here
 Module 03 Assignment
 
 Assignment 03 requires you to install python, pip, & Jupyter Notebook. The first assignment in Jupyter Notebook is more about setting things up than creating visualizations. Operationally, we need to keep python, pip updated and install several packages on our machine. Additionally, we need to connect to our SQL Server Instance. Again, I always like to repeat this. This is a SQL Server Database certificate. Therefore, we always build for future scaling. Do not upload csv files. Always use a data warehouse for the backend.
+![image](https://github.com/timothyjpauley/BIDD330_Spring2024/assets/23246939/0e30196b-9e91-4df0-ba02-a8edae1470e7)
 
 Besides the Jupyter Notebook you need to insert the Bing Covid database into your local instance using the documentation from the final. Then create a backup file as a data Extract data tier application. Next write a store procedure to change the datatypes to a more appropriate type.
 
