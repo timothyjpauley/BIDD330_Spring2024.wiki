@@ -32,6 +32,7 @@ REQUIREMENTS:
 	2 pages
 	At your GutHub account optionally word.doc
 
+![image](https://github.com/timothyjpauley/BIDD330_Spring2024/assets/23246939/7d200644-40e7-4c41-acac-c074006e2902)
 
 REVIEW THE FOLLOWING ARTICLES/VIDEOS:
 •	Scan https://en.wikipedia.org/wiki/Project_Jupyter
